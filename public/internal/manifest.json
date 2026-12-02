@@ -4,15 +4,15 @@
     "channel": "internal",
     "packageName": "com.mangafroggy.app.internal",
     "versionName": "1.1.1",
-    "versionCode": 114,
+    "versionCode": 115,
     "minSupportedVersionCode": 4,
-    "publishedAt": "2026-12-02T15:27:54Z",
-    "apkUrl": "https://github.com/hsanchez-git/manga-froggy-releases/releases/download/internal-code114/manga-froggy-internal-code114.apk",
-    "apkSize": 66543212,
-    "sha256": "ed7e9ccf8ec1ced15cdf0b75ea22a8d5a7176bf9803943686d4bdc9bbe28e17e",
-    "releaseNotes": "Actualización manual de transición para recuperar las actualizaciones desde Ajustes. Incluye las mejoras de lectura y privacidad de CODE113.",
+    "publishedAt": "2026-12-02T19:44:42Z",
+    "apkUrl": "https://github.com/hsanchez-git/manga-froggy-releases/releases/download/internal-code115/manga-froggy-internal-code115.apk",
+    "apkSize": 66549180,
+    "sha256": "cf650d3828f81b97146221433cfd7dddc10ccc88615f56ef71e6fd2ee4396161",
+    "releaseNotes": "El actualizador muestra un mensaje más claro si falla la comprobación y permite consultar y copiar el diagnóstico de cada servidor desde Ajustes.",
     "mandatory": false,
     "signerId": "mf-app-2026"
   },
-  "signature": "12e21a3335e8a1cc4fec1a916319bf7d52e7b0c0572b0fe394aead6970b3bf05ff52a8e954ff9bdbf8fd59428f996d2b51dce90484e485b5d8c0d1167c1b8c00"
+  "signature": "4076e664c8bd5174bcae57cadc0d10f43e1f8ef800fef646e50b455920216ae8899fd6de53cb33904346e9751ba59287dc1f9b5db442056fc06fc72783b5120a"
 }
