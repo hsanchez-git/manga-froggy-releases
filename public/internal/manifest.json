@@ -4,15 +4,15 @@
     "channel": "internal",
     "packageName": "com.mangafroggy.app.internal",
     "versionName": "1.1.1",
-    "versionCode": 115,
+    "versionCode": 116,
     "minSupportedVersionCode": 4,
-    "publishedAt": "2026-12-02T19:44:42Z",
-    "apkUrl": "https://github.com/hsanchez-git/manga-froggy-releases/releases/download/internal-code115/manga-froggy-internal-code115.apk",
-    "apkSize": 66549180,
-    "sha256": "cf650d3828f81b97146221433cfd7dddc10ccc88615f56ef71e6fd2ee4396161",
-    "releaseNotes": "El actualizador muestra un mensaje más claro si falla la comprobación y permite consultar y copiar el diagnóstico de cada servidor desde Ajustes.",
+    "publishedAt": "2026-12-03T09:46:15Z",
+    "apkUrl": "https://github.com/hsanchez-git/manga-froggy-releases/releases/download/internal-code116/manga-froggy-internal-code116.apk",
+    "apkSize": 66551044,
+    "sha256": "1408a8397ab1b73486f2cfce2758068d085f1504c8a92b4d6a3e1fd753b4ee84",
+    "releaseNotes": "Si una fuente anuncia un capítulo pero no entrega sus páginas, el lector explica el fallo y permite buscar otras ediciones. En Seguir leyendo, toca la portada o el título para abrir la ficha exacta, o Continuar leyendo para recuperar tu posición.",
     "mandatory": false,
     "signerId": "mf-app-2026"
   },
-  "signature": "4076e664c8bd5174bcae57cadc0d10f43e1f8ef800fef646e50b455920216ae8899fd6de53cb33904346e9751ba59287dc1f9b5db442056fc06fc72783b5120a"
+  "signature": "9c9204e0150dbd73327af607ebb5d363ae701072abe1b1baafaa0ca0e22ef2004484c2faa54ebf0339dc2ddf01b67964e9f1ee6bf19b4145b1adf5aa7243e005"
 }
