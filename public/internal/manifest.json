@@ -4,15 +4,15 @@
     "channel": "internal",
     "packageName": "com.mangafroggy.app.internal",
     "versionName": "1.1.1",
-    "versionCode": 116,
+    "versionCode": 117,
     "minSupportedVersionCode": 4,
-    "publishedAt": "2026-12-03T09:46:15Z",
-    "apkUrl": "https://github.com/hsanchez-git/manga-froggy-releases/releases/download/internal-code116/manga-froggy-internal-code116.apk",
-    "apkSize": 66551044,
-    "sha256": "1408a8397ab1b73486f2cfce2758068d085f1504c8a92b4d6a3e1fd753b4ee84",
-    "releaseNotes": "Si una fuente anuncia un capítulo pero no entrega sus páginas, el lector explica el fallo y permite buscar otras ediciones. En Seguir leyendo, toca la portada o el título para abrir la ficha exacta, o Continuar leyendo para recuperar tu posición.",
+    "publishedAt": "2026-12-07T13:10:07Z",
+    "apkUrl": "https://github.com/hsanchez-git/manga-froggy-releases/releases/download/internal-code117/manga-froggy-internal-code117.apk",
+    "apkSize": 66754344,
+    "sha256": "a4daa6f20a7c752f73372e04a51040e45bd87ee7c85aecb72e77fd971f08a672",
+    "releaseNotes": "Nueva ficha Moonpond y mejor gestión de descargas. El lector conserva la lectura offline disponible y responde mejor cuando una imagen tarda o una fuente restringe el acceso. Las ediciones siguen conservando sus marcadores independientes.",
     "mandatory": false,
     "signerId": "mf-app-2026"
   },
-  "signature": "9c9204e0150dbd73327af607ebb5d363ae701072abe1b1baafaa0ca0e22ef2004484c2faa54ebf0339dc2ddf01b67964e9f1ee6bf19b4145b1adf5aa7243e005"
+  "signature": "0718b7834ae4e63a2e72133f5869db5b50aa0d89947213a65707ee991f99c617cac7085c823b2b40c015a711146d046f53d69427c60884e157c2f7bdefc58104"
 }
