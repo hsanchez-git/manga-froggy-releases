@@ -4,15 +4,15 @@
     "channel": "internal",
     "packageName": "com.mangafroggy.app.internal",
     "versionName": "1.1.1",
-    "versionCode": 118,
+    "versionCode": 119,
     "minSupportedVersionCode": 4,
-    "publishedAt": "2026-12-19T21:01:40Z",
-    "apkUrl": "https://github.com/hsanchez-git/manga-froggy-releases/releases/download/internal-code118/manga-froggy-internal-code118.apk",
-    "apkSize": 66914152,
-    "sha256": "8309d0824704f8c3995e20b2a817875c940baac704dff7d69ec570c307e1dc66",
-    "releaseNotes": "Mejoras en la búsqueda de mangas, las ediciones en español y las alternativas en otros idiomas. Seguir leyendo recupera capítulos verificados si falla una fuente y conserva el marcador cuando la posición es incierta. Se ha mejorado el zoom y retirado la opción Leer hasta ponerme al día.",
+    "publishedAt": "2026-12-21T14:58:00Z",
+    "apkUrl": "https://github.com/hsanchez-git/manga-froggy-releases/releases/download/internal-code119/manga-froggy-internal-code119.apk",
+    "apkSize": 66931564,
+    "sha256": "1f1a4a530a48f3d0a0e952e480b7ecba94579845e67cd9264071bc5a601e6d57",
+    "releaseNotes": "Mejoras de fluidez al pasar páginas y de reanudación al cambiar de fuente. El zoom se conserva al avanzar y recupera la posición al volver. Mejor acceso a traducciones y extras y corrección de la lectura en HeavenManga.",
     "mandatory": false,
     "signerId": "mf-app-2026"
   },
-  "signature": "566c7f360b694159010f9c81bc65fb1bdbf0d7df4f22d60e64f1a6e9256e9502678c552b16fa3164df177405e632f806109e20705966e0b47ea662c98060490a"
+  "signature": "d9fe6b1b12d419c79db189dd67875e29863dce39da2dfc0af241209c24fb4a8aeb891b45b85aa3bb0a9e0fd0d8b01fc8442e20af0fda65a029aff3848406df0f"
 }
